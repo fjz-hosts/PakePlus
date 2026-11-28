@@ -1,0 +1,1 @@
+document.getElementById("t").textContent="js loaded: "+new Date().toISOString()
